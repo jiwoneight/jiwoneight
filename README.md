@@ -14,7 +14,7 @@
 블랙박스 영상으로 자동차 사고 사실을 정리하고 과실비율 검토 초안을 만드는 보상 업무 지원 서비스<br>
 `Python` `FastAPI` `YOLO` `Next.js` `Supabase`
 
-**3. 🔥 [LA 산불 피해 영역 분할](https://github.com/uiiiqns/Vision_project)** · 팀 · 2026.05<br>
+**3. 🔥 [LA 산불 피해 영역 분할](https://github.com/uiiiqns/Vision_project)** · 팀(2명) · 2026.05<br>
 Sentinel-2 위성 영상으로 산불 전후를 비교(dNBR)하고 SAM2로 피해 영역 분할<br>
 `Python` `Google Earth Engine` `SAM2`
 
