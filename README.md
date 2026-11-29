@@ -1,6 +1,6 @@
 ## 🐣 정지원 · 숭실대학교 AI소프트웨어학부
 
-📮 your@email.com &nbsp;|&nbsp; 📝 [블로그](https://블로그주소) &nbsp;|&nbsp; 💼 [LinkedIn](https://링크드인주소)
+📮 jiwoneight@gmail.com &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/feed/)
 
 ---
 
