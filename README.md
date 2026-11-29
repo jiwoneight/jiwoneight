@@ -6,8 +6,12 @@
 
 ### 📂 Projects
 
-**1. 🧳 [짐이지 (JimEasy)](https://github.com/CARRY-CHECK/jimeasy-backend)** · 팀(4명) · 2026.11
+**1. 🧳 [짐이지 (JimEasy)](https://github.com/CARRY-CHECK/jimeasy-backend)** 
+
+팀(4명) · 2026.11
+
 여행 조건과 물품을 말하면 공식 규정을 근거로 기내·위탁 반입 여부를 알려 주는 AI 챗봇
+
 `Python` `FastAPI` `LangChain` `ChromaDB` `React`
 
 **2. 🚗 [OK문철](https://github.com/Ok-Muncheol/ok-muncheol-be)** · 팀(4명) · 2026.11
